@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matheus Fellipe | Portfólio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Rubik:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- MENU: cada link leva até o "id" de uma seção -->
+  <header id="topo">
+    <nav>
+      <a href="#sobre">Sobre</a> | <a href="#portfolio">Portfólio</a> | <a href="#skills">Skills</a> | <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <!-- SOBRE MIM: a foto é o sol e a div "estrada" é o chão quadriculado -->
+  <section id="sobre">
+    <img src="foto.jpg" alt="Foto de perfil de Matheus Fellipe" class="sol">
+    <div class="intro">
+      <h1>Matheus Fellipe</h1>
+      <p class="cargo">Desenvolvimento Web Front-end</p>
+      <p>Olá! Estudo Ciência da Computação na Universidade Tiradentes (Unit), em Aracaju-SE. Faço sistemas web e programas que usam IA, e gosto de transformar ideias em coisas que dá para usar. Hoje estudo front-end com JavaScript, agentes de IA e engenharia de software, e estou aberto a conversar sobre projetos, estágios e vagas na área.</p>
+    </div>
+    <div class="estrada"></div>
+  </section>
+
+  <!-- PORTFÓLIO: cada projeto tem um texto e um desenho (cena) feito com CSS -->
+  <section id="portfolio">
+    <a href="#topo" class="topo" aria-label="Voltar ao topo">▲</a>
+    <h2>Portfólio</h2>
+    <a class="projeto banca" href="https://github.com/MatheusF171/banca-de-agentes" target="_blank">
+      <div>
+        <h3>Banca de Agentes</h3>
+        <p>Cinco agentes de IA revisam um projeto: quatro procuram problemas ao mesmo tempo e o chefe decide se ele pode subir. Claude Code.</p>
+        <b>Ver no GitHub</b>
+      </div>
+      <div class="cena agentes" aria-hidden="true"><i>Hacker <b>✓</b></i><i>Usuário confuso <b>✓</b></i><i>Programador sênior <b>✓</b></i><i>Testador <b>✓</b></i><i>Chefe <b>Aprovado</b></i></div>
+    </a>
+    <a class="projeto lifecare" href="https://github.com/MatheusF171/Life-care" target="_blank">
+      <div>
+        <h3>LifeCare</h3>
+        <p>Sistema web de registros de pacientes: cadastro, prontuário, consultas, alerta de alergia e modo noturno. HTML, CSS e JavaScript.</p>
+        <b>Ver no GitHub</b>
+      </div>
+      <svg class="cena pulso" viewBox="0 0 400 200" aria-hidden="true"><path d="M0 110h110l15-30 20 60 30-130 30 180 20-80h175"/></svg>
+    </a>
+    <a class="projeto musica" href="https://github.com/MatheusF171/Acerte-a-musica" target="_blank">
+      <div>
+        <h3>Acerte a Música</h3>
+        <p>Jogo de adivinhar a música a partir de trechos curtos de playlists do Spotify ou Deezer. O refrão é detectado automaticamente. HTML, CSS e JavaScript.</p>
+        <b>Ver no GitHub</b>
+      </div>
+      <div class="cena som" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </a>
+  </section>
+
+  <!-- SKILLS: cada prédio é uma habilidade e a altura (height) é o nível -->
+  <section id="skills">
+    <a href="#topo" class="topo" aria-label="Voltar ao topo">▲</a>
+    <h2>Skills</h2>
+    <ul class="cidade">
+      <li style="height: 90%"><b>90%</b><span>HTML</span></li>
+      <li style="height: 65%"><b>65%</b><span>JavaScript</span></li>
+      <li style="height: 80%"><b>80%</b><span>CSS</span></li>
+      <li style="height: 50%"><b>50%</b><span>UI/UX</span></li>
+      <li style="height: 60%"><b>60%</b><span>Git/GitHub</span></li>
+      <li style="height: 70%"><b>70%</b><span>Agentes de IA</span></li>
+    </ul>
+  </section>
+
+  <!-- CONTATO: formulário validado no script.js -->
+  <section id="contato">
+    <a href="#topo" class="topo" aria-label="Voltar ao topo">▲</a>
+    <div class="links">
+      <h2>Contato</h2>
+      <a href="mailto:matheusfellipe1712@gmail.com">E-mail</a>
+      <a href="https://www.linkedin.com/in/matheus-fellipe-968147382/" target="_blank">LinkedIn</a>
+      <a href="https://github.com/MatheusF171" target="_blank">GitHub</a>
+    </div>
+    <form id="formulario" novalidate>
+      <label for="nome">Nome *</label>
+      <input type="text" id="nome" placeholder="Seu nome">
+      <label for="email">E-mail *</label>
+      <input type="email" id="email" placeholder="seu@email.com">
+      <label for="mensagem">Mensagem *</label>
+      <textarea id="mensagem" rows="4" placeholder="Escreva sua mensagem"></textarea>
+      <p id="aviso" aria-live="polite"></p>
+      <div class="botoes"><button type="reset">Limpar</button><button type="submit">Enviar</button></div>
+    </form>
+  </section>
+
+  <footer>Matheus Fellipe © 2026. Todos os direitos reservados</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
