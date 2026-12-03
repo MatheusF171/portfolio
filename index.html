@@ -6,7 +6,7 @@
   <title>Matheus Fellipe | Portfólio</title>
   <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Rubik:wght@400;600&display=swap" rel="stylesheet">
   <!-- Mudou o CSS? Aumente o número do "v" para o navegador baixar a versão nova -->
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
   <!-- MENU: cada link leva até o "id" de uma seção -->
@@ -16,44 +16,46 @@
     </nav>
   </header>
 
-  <!-- SOBRE MIM: a div "estrada" é o chão quadriculado -->
+  <!-- SOBRE MIM: o nome fica em pé no horizonte e a div "estrada" é o chão -->
   <section id="sobre">
-    <img src="foto.jpg" alt="Foto de perfil de Matheus Fellipe" class="foto">
     <div class="intro">
-      <h1>Matheus Fellipe</h1>
-      <p class="cargo">Desenvolvimento Web Front-end</p>
-      <p>Olá! Estudo Ciência da Computação na Universidade Tiradentes (Unit), em Aracaju-SE. Faço sistemas web e programas que usam IA, e gosto de transformar ideias em coisas que dá para usar. Hoje estudo front-end com JavaScript, agentes de IA e engenharia de software, e estou aberto a conversar sobre projetos, estágios e vagas na área.</p>
+      <img src="foto.jpg" alt="Foto de perfil de Matheus Fellipe" class="foto">
+      <div>
+        <p class="cargo">Desenvolvimento Web Front-end</p>
+        <p>Olá! Estudo Ciência da Computação na Universidade Tiradentes (Unit), em Aracaju-SE. Faço sistemas web e programas que usam IA, e gosto de transformar ideias em coisas que dá para usar. Hoje estudo front-end com JavaScript, agentes de IA e engenharia de software, e estou aberto a conversar sobre projetos, estágios e vagas na área.</p>
+      </div>
     </div>
+    <h1>Matheus Fellipe</h1>
     <div class="estrada"></div>
   </section>
 
-  <!-- PORTFÓLIO: cada projeto tem um texto e um desenho (cena) feito com CSS -->
+  <!-- PORTFÓLIO: cada projeto tem um texto e um horizonte (cena) desenhado no chão -->
   <section id="portfolio">
     <a href="#topo" class="topo" aria-label="Voltar ao topo">▲</a>
     <h2>Portfólio</h2>
     <a class="projeto banca" href="https://github.com/MatheusF171/banca-de-agentes" target="_blank">
+      <h3>Banca de Agentes</h3>
       <div>
-        <h3>Banca de Agentes</h3>
         <p>Cinco agentes de IA revisam um projeto: quatro procuram problemas ao mesmo tempo e o chefe decide se ele pode subir. Claude Code.</p>
         <b>Ver no GitHub</b>
       </div>
-      <div class="cena agentes" aria-hidden="true"><i>Hacker <b>✓</b></i><i>Usuário confuso <b>✓</b></i><i>Programador sênior <b>✓</b></i><i>Testador <b>✓</b></i><i>Chefe <b>Aprovado</b></i></div>
+      <div class="cena agentes" aria-hidden="true"><i>Hacker ✓</i><i>Usuário confuso ✓</i><i>Programador sênior ✓</i><i>Testador ✓</i><i>Chefe: aprovado</i></div>
     </a>
     <a class="projeto lifecare" href="https://github.com/MatheusF171/Life-care" target="_blank">
+      <h3>LifeCare</h3>
       <div>
-        <h3>LifeCare</h3>
         <p>Sistema web de registros de pacientes: cadastro, prontuário, consultas, alerta de alergia e modo noturno. HTML, CSS e JavaScript.</p>
         <b>Ver no GitHub</b>
       </div>
-      <svg class="cena pulso" viewBox="0 0 400 200" aria-hidden="true"><path d="M0 110h110l15-30 20 60 30-130 30 180 20-80h175"/></svg>
+      <svg class="cena pulso" viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90h42l8-14 10 20 14-90 16 94 10-10h33h42l8-14 10 20 14-90 16 94 10-10h33h42l8-14 10 20 14-90 16 94 10-10h33h9v10H0z"/></svg>
     </a>
     <a class="projeto musica" href="https://github.com/MatheusF171/Acerte-a-musica" target="_blank">
+      <h3>Acerte a Música</h3>
       <div>
-        <h3>Acerte a Música</h3>
         <p>Jogo de adivinhar a música a partir de trechos curtos de playlists do Spotify ou Deezer. O refrão é detectado automaticamente. HTML, CSS e JavaScript.</p>
         <b>Ver no GitHub</b>
       </div>
-      <div class="cena som" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="cena som" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     </a>
   </section>
 
@@ -62,12 +64,12 @@
     <a href="#topo" class="topo" aria-label="Voltar ao topo">▲</a>
     <h2>Skills</h2>
     <ul class="cidade">
-      <li style="height: 90%"><b>90%</b><span>HTML</span></li>
-      <li style="height: 65%"><b>65%</b><span>JavaScript</span></li>
-      <li style="height: 80%"><b>80%</b><span>CSS</span></li>
-      <li style="height: 50%"><b>50%</b><span>UI/UX</span></li>
-      <li style="height: 60%"><b>60%</b><span>Git/GitHub</span></li>
-      <li style="height: 70%"><b>70%</b><span>Agentes de IA</span></li>
+      <li style="height: 90%"><b>HTML <small>90%</small></b></li>
+      <li style="height: 65%"><b>JavaScript <small>65%</small></b></li>
+      <li style="height: 80%"><b>CSS <small>80%</small></b></li>
+      <li style="height: 50%"><b>UI/UX <small>50%</small></b></li>
+      <li style="height: 60%"><b>Git/GitHub <small>60%</small></b></li>
+      <li style="height: 70%"><b>Agentes de IA <small>70%</small></b></li>
     </ul>
   </section>
 
@@ -76,7 +78,7 @@
     <a href="#topo" class="topo" aria-label="Voltar ao topo">▲</a>
     <div class="links">
       <h2>Contato</h2>
-      <a href="mailto:matheusfellipe1712@gmail.com">E-mail</a>
+      <a href="mailto:matheusfellipe1712@gmail.com">matheusfellipe1712@gmail.com</a>
       <a href="https://www.linkedin.com/in/matheus-fellipe-968147382/" target="_blank">LinkedIn</a>
       <a href="https://github.com/MatheusF171" target="_blank">GitHub</a>
     </div>
