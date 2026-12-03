@@ -16,10 +16,10 @@ header::after { content: ''; position: absolute; inset: auto 0 0; height: 3px; b
 nav a { color: inherit; text-decoration: none; margin: 0 6px; }
 nav a:hover { color: var(--destaque); }
 
-/* SOBRE: o sol fica atrás da estrada */
-#sobre { display: flex; align-items: flex-end; justify-content: center; gap: 6vw; min-height: calc(100svh - 56px); padding: 40px var(--lado) 160px; background: linear-gradient(var(--escuro), #7a3386); overflow: clip; }
-.sol { width: min(36vw, 400px); border: 12px solid var(--luz); border-radius: 50%; mask: linear-gradient(#000 85%, #0000 0 87%, #000 0 91%, #0000 0 94%, #000 0); }
-.intro { align-self: center; max-width: 560px; }
+/* SOBRE */
+#sobre { display: flex; align-items: center; justify-content: center; gap: 6vw; min-height: calc(100svh - 56px); padding: 40px var(--lado) 160px; background: linear-gradient(var(--escuro), #7a3386); overflow: clip; }
+.foto { width: min(36vw, 400px); border-radius: 50%; }
+.intro { max-width: 560px; }
 h1 { font-size: clamp(2.8rem, 7vw, 5.5rem); }
 .cargo { color: var(--luz); font-size: 1.2rem; font-weight: 600; margin: 12px 0; }
 .estrada { position: absolute; inset: auto 0 0; height: 160px; background: var(--escuro); border-top: 3px solid var(--destaque); overflow: clip; perspective: 200px; perspective-origin: top; }
@@ -72,8 +72,8 @@ footer { padding: 20px var(--lado); font-size: 0.9rem; }
 /* RESPONSIVO: em telas pequenas, os itens ficam um embaixo do outro */
 @media (max-width: 900px) {
   header { text-align: center; }
-  #sobre { flex-direction: column-reverse; align-items: center; justify-content: space-between; gap: 30px; padding-bottom: 110px; }
-  .sol { width: min(60vw, 320px); }
+  #sobre { flex-direction: column-reverse; gap: 30px; padding-bottom: 150px; }
+  .foto { width: min(60vw, 320px); }
   .estrada { height: 110px; }
   .projeto, #contato { grid-template-columns: 1fr; gap: 20px; }
   .cena { order: -1; height: 200px; max-width: 340px; }
@@ -85,7 +85,6 @@ footer { padding: 20px var(--lado); font-size: 0.9rem; }
   html { scroll-behavior: smooth; }
   @supports (animation-timeline: view()) {
     header::after { animation: crescer linear; animation-timeline: scroll(); }
-    .sol { animation: nascer 1.4s cubic-bezier(0.23, 1, 0.32, 1), por-do-sol linear both; animation-timeline: auto, scroll(); animation-range: normal, 0 90vh; }
     .estrada::before { animation: dirigir linear 10; animation-timeline: scroll(); animation-range: 0 100vh; }
     .som i { animation: tocar linear 14 alternate; animation-timeline: scroll(); }
     .som i:nth-child(even) { animation-iteration-count: 19; }
@@ -96,8 +95,6 @@ footer { padding: 20px var(--lado); font-size: 0.9rem; }
   }
 }
 @keyframes crescer { from { transform: scaleX(0); } }
-@keyframes nascer { from { translate: 0 80%; } }
-@keyframes por-do-sol { to { transform: translateY(80%); } }
 @keyframes dirigir { to { transform: rotateX(75deg) translateY(60px); } }
 @keyframes tocar { from { clip-path: inset(85% 0 0); } to { clip-path: inset(0); } }
 @keyframes desenhar { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
